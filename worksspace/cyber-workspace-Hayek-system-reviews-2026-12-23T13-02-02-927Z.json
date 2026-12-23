@@ -1,0 +1,2244 @@
+{
+  "format": "cyberworkspace-flow-reviews",
+  "version": 1,
+  "exportedAt": "2026-12-23T13:02:02.927Z",
+  "scope": {
+    "type": "system"
+  },
+  "reviewer": "Hayek",
+  "reviews": [
+    {
+      "key": "FL-06/S02/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:19:06.943Z"
+    },
+    {
+      "key": "FL-01/S04/SC-SUBMIT",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "كل الحقول مطلوبة لا تناسب كل التاسكات ومثل ارفاق لينك قيت هب او ما نتيجه تيست فالمستخدم يجبر على تعبئة خانات ليست متعلقة بلتاسك\n\nحقل مدخل التوكين ومخرج التوكين غير واضح الفهم\n\nBUG-01 وBUG-02: الدليل المطلوب: صور الحقول الإجبارية غير المناسبة للمهمة وحقول Input/Output Token.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-07/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:42:29.422Z"
+    },
+    {
+      "key": "FL-05/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:08:17.486Z"
+    },
+    {
+      "key": "CF-03",
+      "reviewer": "Hayek",
+      "decision": "answered",
+      "notes": "للجميع",
+      "updatedAt": "2026-12-23T09:32:36.575Z"
+    },
+    {
+      "key": "FL-01/FL-01-AP3",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:44:14.560Z"
+    },
+    {
+      "key": "FL-02/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:57:07.850Z"
+    },
+    {
+      "key": "XF-05/S01/SC-HRFORM",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:17:54.535Z"
+    },
+    {
+      "key": "FL-04/BR-12",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:05:53.731Z"
+    },
+    {
+      "key": "XF-08/S04",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:45:35.318Z"
+    },
+    {
+      "key": "XF-01/S02/SC-DELEGATIONS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:29:57.746Z"
+    },
+    {
+      "key": "FL-05/FL-05-AP2",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:14:06.223Z"
+    },
+    {
+      "key": "FL-01/S08/SC-MISSIONS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:41:44.091Z"
+    },
+    {
+      "key": "XF-07/BR-03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "نفسها باستثناء السيرش واختلاف في التنسيق\n\nBUG-21 (تحسين): اختلاف البحث والتنسيق. الدليل المطلوب: صور مقارنة الشاشات.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-01/S04/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:30:12.262Z"
+    },
+    {
+      "key": "XF-13/S02",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-12: الاقتراحات والمشاكل تظهر في المكان نفسه.\nBUG-24: لا توجد صفحات أو أقسام واضحة للرجوع إلى تفاصيل الاقتراحات والمشاكل وطلبات المساعدة ومتابعتها بعد تقديمها. الدليل المطلوب: تسجيل التنقل ومحاولة فتح التفاصيل.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "FL-06/FL-06-AP3",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:19:59.227Z"
+    },
+    {
+      "key": "XF-08",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:48:46.575Z"
+    },
+    {
+      "key": "FL-12/S01/SC-SETTINGS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:12:21.042Z"
+    },
+    {
+      "key": "FL-12/BR-06",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "لم يتم الاختباتر بعد",
+      "updatedAt": "2026-12-23T09:13:58.525Z"
+    },
+    {
+      "key": "FL-09/FL-09-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:02:19.928Z"
+    },
+    {
+      "key": "XF-09/XF-09-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:51:45.529Z"
+    },
+    {
+      "key": "XF-07/S03/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:38:18.598Z"
+    },
+    {
+      "key": "FL-10/S03/SC-MISSIONS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:13:18.237Z"
+    },
+    {
+      "key": "FL-05/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:12:34.783Z"
+    },
+    {
+      "key": "XF-09/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:50:06.649Z"
+    },
+    {
+      "key": "XF-07/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:31:46.444Z"
+    },
+    {
+      "key": "FL-07/S01",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-07: يظهر للمستلم أنه تم شكره، لكن نص رسالة الشكر لا يظهر ولا يستطيع قراءته. الدليل المطلوب: صور الرسالة عند المرسل والمستلم.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-03/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:34:29.650Z"
+    },
+    {
+      "key": "XF-08/S02/SC-SUBMIT",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:44:22.706Z"
+    },
+    {
+      "key": "XF-12/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:11:27.245Z"
+    },
+    {
+      "key": "XF-03/S04/SC-HELPBOARD",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-16: بعد إتمام المساعدة يبقى الطلب Open ولا يتحول إلى Closed/Completed. الدليل المطلوب: تسجيل إتمام المساعدة وبقاء الحالة مفتوحة.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "FL-08/FL-08-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:00:31.778Z"
+    },
+    {
+      "key": "FL-05/S04/SC-HELPBOARD",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:13:21.900Z"
+    },
+    {
+      "key": "FL-03/S03/SC-PROFILE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:58:33.653Z"
+    },
+    {
+      "key": "FL-12/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:12:59.110Z"
+    },
+    {
+      "key": "FL-01/BR-02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:49:46.463Z"
+    },
+    {
+      "key": "XF-01/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:29:54.994Z"
+    },
+    {
+      "key": "XF-01/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:30:30.683Z"
+    },
+    {
+      "key": "FL-09/FL-09-AP2",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:02:23.878Z"
+    },
+    {
+      "key": "XF-05/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:18:14.975Z"
+    },
+    {
+      "key": "XF-02/XF-02-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:16:13.005Z"
+    },
+    {
+      "key": "FL-03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:59:42.178Z"
+    },
+    {
+      "key": "XF-06/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:21:49.649Z"
+    },
+    {
+      "key": "FL-04/FL-04-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:04:40.634Z"
+    },
+    {
+      "key": "FL-04/S02/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:04:00.204Z"
+    },
+    {
+      "key": "FL-12/BR-08",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:14:03.920Z"
+    },
+    {
+      "key": "XF-08/S02/SC-TASK",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:44:07.559Z"
+    },
+    {
+      "key": "FL-05/S03/SC-WORKSPACE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:12:26.941Z"
+    },
+    {
+      "key": "XF-10/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:04:31.589Z"
+    },
+    {
+      "key": "XF-09/S03/SC-REVIEWERLIST",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:50:32.217Z"
+    },
+    {
+      "key": "XF-01/S04",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:30:09.221Z"
+    },
+    {
+      "key": "FL-05/S04",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:13:03.964Z"
+    },
+    {
+      "key": "XF-02/S01/SC-TASK",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-31: يمكن تقديم طلب وقت إضافي إلى موظف عادي غير مسؤول عن مقدم الطلب. لم يتم التحقق من وصوله أو إمكانية الموافقة. الدليل المطلوب: تسجيل اختيار الموظف وإرسال الطلب.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-08/S04/SC-DECIDE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:45:24.717Z"
+    },
+    {
+      "key": "FL-03/S03/SC-WORKSPACE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:58:40.895Z"
+    },
+    {
+      "key": "FL-09/FL-09-AP3",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:02:26.588Z"
+    },
+    {
+      "key": "FL-02/S03/SC-REWORK",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:57:32.623Z"
+    },
+    {
+      "key": "XF-12/XF-12-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:11:16.918Z"
+    },
+    {
+      "key": "XF-07/S02/SC-ACH",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:31:52.357Z"
+    },
+    {
+      "key": "XF-13/XF-13-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:25:34.370Z"
+    },
+    {
+      "key": "Q-11",
+      "reviewer": "Hayek",
+      "decision": "answered",
+      "notes": "التاكد من شاشات القبول والتحكم والموارد البسرية وةالاشعارات",
+      "updatedAt": "2026-12-23T09:16:50.230Z"
+    },
+    {
+      "key": "FL-12/S02/SC-TEAMCALENDAR",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:12:40.171Z"
+    },
+    {
+      "key": "XF-09/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:52:08.684Z"
+    },
+    {
+      "key": "XF-10/XF-10-AP2",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:04:21.973Z"
+    },
+    {
+      "key": "FL-04/FL-04-AP2",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:04:55.711Z"
+    },
+    {
+      "key": "XF-02",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-04 (محتمل): لم تظهر شاشة مراجعة الوقت الإضافي؛ لم يتم تأكيد غيابها عند الأدمن المخوّل. الدليل المطلوب: فحص حساب المسؤول بعد إرسال طلب تجريبي. حالة الرفض السابقة تحتاج إعادة تحقق.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-05",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:21:36.120Z"
+    },
+    {
+      "key": "XF-11/S01/SC-SKILLS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:05:07.718Z"
+    },
+    {
+      "key": "XF-07/S01/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:31:33.000Z"
+    },
+    {
+      "key": "FL-10/BR-05",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:14:43.737Z"
+    },
+    {
+      "key": "FL-07/BR-05",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:32:04.802Z"
+    },
+    {
+      "key": "XF-10/XF-10-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:04:13.149Z"
+    },
+    {
+      "key": "XF-03/S05/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:34:09.886Z"
+    },
+    {
+      "key": "XF-05/XF-05-AP3",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:19:22.889Z"
+    },
+    {
+      "key": "FL-04/S03/SC-HRPEOPLE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:04:31.973Z"
+    },
+    {
+      "key": "XF-08/S01/SC-PROJECT",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "لما يكون عدد الاعضاء كبير الدراق دروب ممكن يصير صعب\n\nBUG-19 (تحسين محتمل): صعوبة السحب والإفلات مع كثرة الأعضاء. الدليل المطلوب: تسجيل تجربة بعدد كبير من الأعضاء.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-11/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:06:44.696Z"
+    },
+    {
+      "key": "XF-12/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:11:10.162Z"
+    },
+    {
+      "key": "FL-02/BR-03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:59:51.965Z"
+    },
+    {
+      "key": "XF-09/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:50:17.032Z"
+    },
+    {
+      "key": "FL-06/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:28:53.148Z"
+    },
+    {
+      "key": "FL-01/S07/SC-DECIDE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:41:18.818Z"
+    },
+    {
+      "key": "XF-04/S02/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:18:50.460Z"
+    },
+    {
+      "key": "FL-01/BR-03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:51:00.874Z"
+    },
+    {
+      "key": "XF-05/BR-12",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:20:36.560Z"
+    },
+    {
+      "key": "XF-02/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:15:51.916Z"
+    },
+    {
+      "key": "FL-10",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:15:47.994Z"
+    },
+    {
+      "key": "FL-07/S03/SC-REWARDS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:31:48.797Z"
+    },
+    {
+      "key": "XF-10/S03/SC-SOPREVIEW",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:04:01.352Z"
+    },
+    {
+      "key": "Q-15",
+      "reviewer": "Hayek",
+      "decision": "answered",
+      "notes": "ما عندي اكسيز عليها",
+      "updatedAt": "2026-12-23T12:30:39.887Z"
+    },
+    {
+      "key": "FL-08/S01/SC-SOP",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:49:12.029Z"
+    },
+    {
+      "key": "FL-06/BR-03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:21:58.975Z"
+    },
+    {
+      "key": "XF-10/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:03:49.490Z"
+    },
+    {
+      "key": "FL-02/S03/SC-DECIDE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:57:22.414Z"
+    },
+    {
+      "key": "FL-04/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:05:51.159Z"
+    },
+    {
+      "key": "FL-10/BR-13",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:15:39.187Z"
+    },
+    {
+      "key": "XF-03/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:33:34.482Z"
+    },
+    {
+      "key": "FL-07",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:48:38.957Z"
+    },
+    {
+      "key": "FL-03/S02/SC-DAY",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-05: البيانات فعلية وليست شكلية، لكن احتساب ساعات العمل اليومية غير صحيح، والإحصائيات والرسوم البيانية تعرض نتائج خاطئة. الدليل المطلوب: مقارنة ساعات المهام الفعلية مع الساعات والإحصائيات في يومي.\nBUG-33: عند إدخال نشاط يدوي لفترة فارغة في يومي (مثل استراحة) والضغط على Save ثم Refresh يختفي النشاط وكأنه لم يُحفظ. الدليل المطلوب: تسجيل الإدخال والحفظ ثم تحديث الصفحة واختفاء النشاط.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "FL-02/S01/SC-TASK",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:55:59.032Z"
+    },
+    {
+      "key": "FL-05/FL-05-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:13:58.346Z"
+    },
+    {
+      "key": "Q-06",
+      "reviewer": "Hayek",
+      "decision": "answered",
+      "notes": "نعم",
+      "updatedAt": "2026-12-23T09:19:39.710Z"
+    },
+    {
+      "key": "FL-08/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:49:19.943Z"
+    },
+    {
+      "key": "XF-09/S01/SC-DECIDE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:49:40.219Z"
+    },
+    {
+      "key": "FL-01/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:10:18.768Z"
+    },
+    {
+      "key": "XF-07/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:31:29.174Z"
+    },
+    {
+      "key": "FL-01/S03/SC-TASK",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-03 وBUG-27: يمكن تسجيل وقت إضافي على مهمة لم يبدأ العمل عليها أو مهمة مكتملة. الدليل المطلوب: تسجيل حالة كل مهمة وإمكانية طلب الوقت الإضافي.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-01/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:25:52.101Z"
+    },
+    {
+      "key": "FL-12/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:13:14.023Z"
+    },
+    {
+      "key": "FL-10/S02/SC-DENIED",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:12:45.020Z"
+    },
+    {
+      "key": "XF-08/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:44:32.288Z"
+    },
+    {
+      "key": "FL-01/BR-07",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:52:04.351Z"
+    },
+    {
+      "key": "FL-08/S02/SC-SOPFORM",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "الاجراء يجب ان يظهر بلبداية عند المشرفين وفي حال الموافقه عليه  يجب ان  يتم  ظهوره عند  باقي المستخدمين\n\nBUG-13 (يحتاج تحققاً): الدليل المطلوب: مقارنة ظهور الإجراء قبل الاعتماد عند المشرف والموظف.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "FL-04/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:04:06.325Z"
+    },
+    {
+      "key": "XF-14",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:47:58.590Z"
+    },
+    {
+      "key": "FL-05/FL-05-AP4",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:14:27.020Z"
+    },
+    {
+      "key": "XF-01/XF-01-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:30:24.644Z"
+    },
+    {
+      "key": "FL-01/S06/SC-TASK",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:36:27.597Z"
+    },
+    {
+      "key": "FL-12/S03/SC-SETTINGS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:13:17.561Z"
+    },
+    {
+      "key": "Q-04",
+      "reviewer": "Hayek",
+      "decision": "answered",
+      "notes": "لم يتم الاختبار بعد",
+      "updatedAt": "2026-12-23T09:13:36.677Z"
+    },
+    {
+      "key": "FL-05/S01/SC-TASK",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:06:58.681Z"
+    },
+    {
+      "key": "FL-01/BR-01",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "بعض الحقول تكون اجبارية رغم عدم وجود داع لها ممت يجبر المستخدم بتعبئة بينات بشكل متكرر",
+      "updatedAt": "2026-12-23T07:49:37.422Z"
+    },
+    {
+      "key": "FL-01/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:10:48.585Z"
+    },
+    {
+      "key": "XF-06/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:21:58.597Z"
+    },
+    {
+      "key": "FL-11/BR-05",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:18:46.250Z"
+    },
+    {
+      "key": "XF-06/XF-06-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:23:07.538Z"
+    },
+    {
+      "key": "FL-05/S03/SC-TASK",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:08:58.573Z"
+    },
+    {
+      "key": "XF-01/S03/SC-DELEGATIONS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:30:02.470Z"
+    },
+    {
+      "key": "FL-08",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:01:34.340Z"
+    },
+    {
+      "key": "XF-09/S03/SC-REVIEWFORM",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-08: يظهر قرار قبول أو رفض المهمة، لكن تفاصيل المراجعة والعلامة والملاحظات لا تظهر للموظف. الدليل المطلوب: مقارنة نتيجة المراجعة عند المراجع والموظف.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-06/S02/SC-HRPEOPLE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:22:01.670Z"
+    },
+    {
+      "key": "XF-05/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:18:06.047Z"
+    },
+    {
+      "key": "FL-12/S02/SC-HRPEOPLE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:12:52.213Z"
+    },
+    {
+      "key": "Q-01",
+      "reviewer": "Hayek",
+      "decision": "answered",
+      "notes": "نعم",
+      "updatedAt": "2026-12-23T08:52:00.000Z"
+    },
+    {
+      "key": "FL-04/FL-04-AP3",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:05:07.464Z"
+    },
+    {
+      "key": "XF-13/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:22:00.551Z"
+    },
+    {
+      "key": "FL-09/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:02:06.973Z"
+    },
+    {
+      "key": "XF-10/S02/SC-SOPREVIEW",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:03:52.650Z"
+    },
+    {
+      "key": "XF-10/S01/SC-SOP",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:03:43.800Z"
+    },
+    {
+      "key": "FL-06/FL-06-AP2",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:19:49.906Z"
+    },
+    {
+      "key": "XF-04/S01/SC-PROJREQUESTS",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-22: يمكن اختيار موظف عادي وإرسال طلب تأجيل إليه رغم أن المتوقع حصره بالمشرفين المخوّلين. وصول الطلب وإمكانية اتخاذ القرار غير مؤكدين. الدليل المطلوب: تسجيل اختيار الموظف والإرسال.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-02/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:14:41.802Z"
+    },
+    {
+      "key": "XF-07/XF-07-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:38:33.158Z"
+    },
+    {
+      "key": "FL-05",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:15:56.547Z"
+    },
+    {
+      "key": "XF-04/S03/SC-PROJREQUESTS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:19:00.382Z"
+    },
+    {
+      "key": "XF-10/S03/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:03:58.579Z"
+    },
+    {
+      "key": "XF-03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:17:18.664Z"
+    },
+    {
+      "key": "Q-09",
+      "reviewer": "Hayek",
+      "decision": "answered",
+      "notes": "لم اجرب لان السيستم كان  يحتوي على اجراء",
+      "updatedAt": "2026-12-23T11:01:17.618Z"
+    },
+    {
+      "key": "XF-08/S03/SC-PROJECT",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:45:09.398Z"
+    },
+    {
+      "key": "XF-10/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:03:37.354Z"
+    },
+    {
+      "key": "XF-03/XF-03-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:34:23.684Z"
+    },
+    {
+      "key": "FL-05/S02/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:08:02.926Z"
+    },
+    {
+      "key": "XF-01/S05/SC-DELEGATIONS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:30:21.598Z"
+    },
+    {
+      "key": "XF-04/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:18:44.320Z"
+    },
+    {
+      "key": "XF-01/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:29:59.985Z"
+    },
+    {
+      "key": "FL-06/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "التقدير يجب ان يحدد بوحده يختارها المسؤول : تاسك طويل الوحده ايام متوسط ساعات  قصير دقائق\n\nBUG-18 (تحسين): اختيار وحدة تقدير الوقت (دقائق/ساعات/أيام). الدليل المطلوب: صورة نموذج التقدير.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-02/S02/SC-OVERTIME",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-04 (محتمل): لم تظهر شاشة مراجعة الوقت الإضافي؛ لم يتم تأكيد غيابها عند الأدمن المخوّل. الدليل المطلوب: فحص حساب المسؤول بعد إرسال طلب تجريبي. حالة الرفض السابقة تحتاج إعادة تحقق.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "FL-02/FL-02-AP2",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:57:50.511Z"
+    },
+    {
+      "key": "XF-04/XF-04-AP3",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:19:14.871Z"
+    },
+    {
+      "key": "FL-01/S05/SC-REWORK",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:34:59.433Z"
+    },
+    {
+      "key": "FL-10/S04/SC-SIGNIN",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:13:41.300Z"
+    },
+    {
+      "key": "XF-13/S01/SC-FEEDBACKBAR",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-23: عناصر Help وSuggest وProblem تظهر كنصوص أسفل الشاشة ولا تستجيب للضغط.\nBUG-25: الخط صغير وموقع العناصر يجعل الوصول إليها وملاحظتها صعباً. الدليل المطلوب: صورة كاملة وتسجيل الضغط دون استجابة.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "FL-12/BR-05",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:13:45.330Z"
+    },
+    {
+      "key": "FL-10/S04",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:13:22.431Z"
+    },
+    {
+      "key": "XF-05/S04",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:18:27.814Z"
+    },
+    {
+      "key": "FL-07/S01/SC-WORKSPACE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:29:38.343Z"
+    },
+    {
+      "key": "FL-11/BR-04",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:18:43.361Z"
+    },
+    {
+      "key": "XF-03/S02/SC-HELPBOARD",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-26 (مؤكد): بعد إرسال طلب مساعدة بعنوان ووصف، لا يرى المساعد سوى العنوان عند القبول وبعد الإتمام، ولا يستطيع الوصول للوصف في أي مكان. الدليل المطلوب: صور الطلب عند المرسل والمساعد بعد القبول والإتمام.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "FL-06/S01/SC-MISSIONS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:18:46.116Z"
+    },
+    {
+      "key": "XF-03/S04",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:33:46.721Z"
+    },
+    {
+      "key": "FL-11/S02",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-10: نشاط مساعدة موظف آخر لا يظهر في Timeline يومي رغم أن التعليمات تتطلب تسجيل جميع الأحداث ومنها المساعدة. الدليل المطلوب: مقارنة نشاط المساعدة مع سجل الأحداث.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "FL-09/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:02:42.027Z"
+    },
+    {
+      "key": "FL-01/S08",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:41:25.095Z"
+    },
+    {
+      "key": "XF-11/S03/SC-SKILLS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:06:47.205Z"
+    },
+    {
+      "key": "Q-10",
+      "reviewer": "Hayek",
+      "decision": "answered",
+      "notes": "نعم",
+      "updatedAt": "2026-12-23T11:02:38.409Z"
+    },
+    {
+      "key": "FL-02/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:56:22.995Z"
+    },
+    {
+      "key": "FL-01/FL-01-AP2",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:44:03.670Z"
+    },
+    {
+      "key": "XF-13/S04",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:25:09.305Z"
+    },
+    {
+      "key": "FL-03/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:58:44.986Z"
+    },
+    {
+      "key": "FL-09/S01/SC-SKILLS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:01:50.206Z"
+    },
+    {
+      "key": "FL-08/FL-08-AP2",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:00:35.301Z"
+    },
+    {
+      "key": "XF-10/S04",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:04:04.784Z"
+    },
+    {
+      "key": "FL-01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:16:22.436Z"
+    },
+    {
+      "key": "XF-11/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:06:36.639Z"
+    },
+    {
+      "key": "FL-02/BR-04",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:00:19.691Z"
+    },
+    {
+      "key": "FL-09/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:01:56.670Z"
+    },
+    {
+      "key": "XF-04",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:19:32.235Z"
+    },
+    {
+      "key": "XF-04/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:18:57.522Z"
+    },
+    {
+      "key": "XF-13/S04/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:26:59.778Z"
+    },
+    {
+      "key": "CF-05",
+      "reviewer": "Hayek",
+      "decision": "answered",
+      "notes": "محاكاة الملفات لا ترفع الختصة بلشات",
+      "updatedAt": "2026-12-23T09:20:01.264Z"
+    },
+    {
+      "key": "XF-09/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:49:34.105Z"
+    },
+    {
+      "key": "XF-07",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:42:34.208Z"
+    },
+    {
+      "key": "XF-11/S02/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:06:40.679Z"
+    },
+    {
+      "key": "XF-03/S01/SC-TASK",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:33:00.234Z"
+    },
+    {
+      "key": "FL-06/FL-06-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:19:39.140Z"
+    },
+    {
+      "key": "FL-10/S04/SC-ACCOUNT",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:13:28.321Z"
+    },
+    {
+      "key": "XF-05/XF-05-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:19:14.869Z"
+    },
+    {
+      "key": "XF-08/S04/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:45:32.615Z"
+    },
+    {
+      "key": "FL-01/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:55:27.523Z"
+    },
+    {
+      "key": "FL-01/FL-01-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:43:58.425Z"
+    },
+    {
+      "key": "FL-01/BR-06",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "لم تختبر بعد لكن يفضل ان تتوقف يوم الجمعه فقط حسب قوانين العمل هنا\n\nBUG-20 (تحسين غير مختبر): مراجعة أيام التوقف وفق سياسة الدوام المعتمدة. الدليل المطلوب: مقارنة إعدادات الدوام والاحتساب.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "FL-01/S05",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:33:16.775Z"
+    },
+    {
+      "key": "FL-02/S01/SC-SUBMIT",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:56:16.932Z"
+    },
+    {
+      "key": "XF-12/S03/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:11:12.928Z"
+    },
+    {
+      "key": "XF-01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T13:01:42.955Z"
+    },
+    {
+      "key": "FL-11/S02/SC-UTIL",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-10: نشاط مساعدة موظف آخر لا يظهر في Timeline يومي رغم أن التعليمات تتطلب تسجيل جميع الأحداث ومنها المساعدة. الدليل المطلوب: مقارنة نشاط المساعدة مع سجل الأحداث.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-02/XF-02-AP2",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:16:21.715Z"
+    },
+    {
+      "key": "XF-09",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:52:22.571Z"
+    },
+    {
+      "key": "FL-03/S02",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-05: البيانات فعلية وليست شكلية، لكن احتساب ساعات العمل اليومية غير صحيح، والإحصائيات والرسوم البيانية تعرض نتائج خاطئة. الدليل المطلوب: مقارنة ساعات المهام الفعلية مع الساعات والإحصائيات في يومي.\nBUG-06: لا يمكن مشاهدة ملخص يوم سابق. الدليل المطلوب: صورة خيارات التنقل بين الأيام.\nBUG-33: عند إدخال نشاط يدوي لفترة فارغة في يومي (مثل استراحة) والضغط على Save ثم Refresh يختفي النشاط وكأنه لم يُحفظ. الدليل المطلوب: تسجيل الإدخال والحفظ ثم تحديث الصفحة واختفاء النشاط.\nBUG-29: يمكن متابعة العمل بعد تسجيل انتهاء الدوام؛ يلزم التحقق من سياسة العمل خارج الدوام. الدليل المطلوب: تسجيل إنهاء الدوام ثم العودة والعمل.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-12",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:12:06.958Z"
+    },
+    {
+      "key": "FL-01/S06",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:38:47.639Z"
+    },
+    {
+      "key": "XF-11/XF-11-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:07:03.724Z"
+    },
+    {
+      "key": "XF-07/XF-07-AP2",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:41:10.310Z"
+    },
+    {
+      "key": "FL-09",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:03:06.793Z"
+    },
+    {
+      "key": "XF-13/XF-13-AP2",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:25:38.430Z"
+    },
+    {
+      "key": "XF-03/S05",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:34:06.216Z"
+    },
+    {
+      "key": "XF-08/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:44:15.470Z"
+    },
+    {
+      "key": "FL-04/S01/SC-HRFORM",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:03:45.581Z"
+    },
+    {
+      "key": "XF-11/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:05:04.484Z"
+    },
+    {
+      "key": "FL-02/FL-02-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:57:39.801Z"
+    },
+    {
+      "key": "XF-05/XF-05-AP2",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:19:20.092Z"
+    },
+    {
+      "key": "FL-01/S01/SC-PLANNING",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:10:34.533Z"
+    },
+    {
+      "key": "FL-06/S02/SC-PROJPENDING",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:19:18.477Z"
+    },
+    {
+      "key": "XF-04/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:18:30.157Z"
+    },
+    {
+      "key": "FL-01/S08/SC-BELL",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "يفضل اضافة تاريخ الاشعار\n\nBUG-17 (تحسين): إضافة تاريخ الإشعار. الدليل المطلوب: صورة الإشعارات.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "FL-03/S01/SC-WORKSPACE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:53:04.934Z"
+    },
+    {
+      "key": "XF-04/S01/SC-PROJECT",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:18:33.681Z"
+    },
+    {
+      "key": "XF-04/S02/SC-PROJREQUESTS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:18:47.006Z"
+    },
+    {
+      "key": "FL-05/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:15:50.597Z"
+    },
+    {
+      "key": "XF-08/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:48:36.947Z"
+    },
+    {
+      "key": "XF-05/S03/SC-HRPEOPLE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:18:21.390Z"
+    },
+    {
+      "key": "FL-08/S02/SC-SOP",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:49:50.332Z"
+    },
+    {
+      "key": "XF-07/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:38:03.872Z"
+    },
+    {
+      "key": "FL-09/S02/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:02:09.363Z"
+    },
+    {
+      "key": "XF-10",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:03:28.261Z"
+    },
+    {
+      "key": "FL-01/S04/SC-TASK",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "المستخدم لا يستطيع العمل على تاسكين بنفس الوقت",
+      "updatedAt": "2026-12-23T07:29:02.761Z"
+    },
+    {
+      "key": "FL-03/BR-08",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:59:35.165Z"
+    },
+    {
+      "key": "FL-02/BR-01",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "يجب ان يختار المسؤول الحقول المطلوبة  في كل تاسك",
+      "updatedAt": "2026-12-23T07:58:31.259Z"
+    },
+    {
+      "key": "FL-04/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:03:32.935Z"
+    },
+    {
+      "key": "XF-03/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:32:53.464Z"
+    },
+    {
+      "key": "XF-13",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:27:06.853Z"
+    },
+    {
+      "key": "XF-14/S01/SC-CHAT",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:47:49.517Z"
+    },
+    {
+      "key": "XF-07/S01/SC-DECIDE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:31:36.355Z"
+    },
+    {
+      "key": "XF-08/BR-03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:48:33.242Z"
+    },
+    {
+      "key": "FL-04/S02/SC-HR",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "BUG-30 (محتمل فقط): طلب التدريب قد يبقى قيد الانتظار؛ لم يتم تأكيد ذلك بعد إتمام موافقة المدير المباشر والموارد البشرية. الدليل المطلوب: صور مراحل الموافقة والحالة النهائية.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-02/S03/SC-OVERTIME",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-04 (محتمل): لم تظهر شاشة مراجعة الوقت الإضافي؛ لم يتم تأكيد غيابها عند الأدمن المخوّل. الدليل المطلوب: فحص حساب المسؤول بعد إرسال طلب تجريبي. حالة الرفض السابقة تحتاج إعادة تحقق.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-13/S03/SC-FEEDBACKINBOX",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-32: رسالة مراجعة الاقتراح لا تظهر لصاحب الاقتراح بعد المراجعة. الدليل المطلوب: مقارنة رسالة المسؤول مع واجهة صاحب الاقتراح.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "FL-01/S01/SC-PROJECTS",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-11: على الموبايل يتعطل تنسيق إعلانات المساحة العامة وتتداخل الكتابات.\nBUG-28: شريط البحث يختفي على الموبايل. الدليل المطلوب: صور مقارنة لنفس الصفحة على الموبايل والكمبيوتر.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "FL-01/S05/SC-DECIDE",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "الملفات لا ترفع بشكل تبقى على الجهاز\n\nBUG-14 (يحتاج تحققاً): يجب تمييز ملفات التسليم الفعلية عن مرفقات المحاكاة. الدليل المطلوب: رفع ملف تسليم تجريبي وفتحه من حساب مخوّل آخر.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "FL-02/S03/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "BUG-09: ملاحظات التصحيح ورسائل المراجع لا تظهر عند الموظف رغم ظهور قرار القبول أو الرفض. الدليل المطلوب: صور الملاحظات عند المسؤول وعند الموظف.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "FL-05/S01/SC-WORKSPACE",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "اقتراحات نموك الى الان لا تعمل قد تكون محاكاة\n\nBUG-15 (يحتاج تحققاً): التأكد هل اقتراحات النمو محاكاة مقصودة. الدليل المطلوب: تسجيل محاولة استخدام الميزة.",
+      "updatedAt": "2026-12-23T12:31:14.148Z"
+    },
+    {
+      "key": "XF-05/S02/SC-HR",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:18:08.671Z"
+    },
+    {
+      "key": "FL-12",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:14:12.978Z"
+    },
+    {
+      "key": "FL-02/BR-02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:59:08.933Z"
+    },
+    {
+      "key": "XF-04/XF-04-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:19:07.915Z"
+    },
+    {
+      "key": "FL-01/S02/SC-PLANNING",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:11:32.585Z"
+    },
+    {
+      "key": "XF-06",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:23:19.209Z"
+    },
+    {
+      "key": "FL-06/BR-05",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:22:08.226Z"
+    },
+    {
+      "key": "XF-08/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:43:09.123Z"
+    },
+    {
+      "key": "XF-12/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:10:51.893Z"
+    },
+    {
+      "key": "XF-11/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:07:19.234Z"
+    },
+    {
+      "key": "XF-10/S04/SC-SOP",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:04:09.332Z"
+    },
+    {
+      "key": "FL-10/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:12:21.272Z"
+    },
+    {
+      "key": "CF-06",
+      "reviewer": "Hayek",
+      "decision": "answered",
+      "notes": "للمستخدم في ملفخ والمسؤول عند الموافقات",
+      "updatedAt": "2026-12-23T09:20:20.869Z"
+    },
+    {
+      "key": "XF-12/S01/SC-TASK",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:08:03.740Z"
+    },
+    {
+      "key": "XF-02/S02/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:15:00.750Z"
+    },
+    {
+      "key": "FL-12/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:12:18.013Z"
+    },
+    {
+      "key": "XF-03/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:33:08.005Z"
+    },
+    {
+      "key": "FL-06",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:29:30.750Z"
+    },
+    {
+      "key": "XF-01/S04/SC-DECIDE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:30:15.245Z"
+    },
+    {
+      "key": "XF-03/S01/SC-WORKSPACE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:32:56.265Z"
+    },
+    {
+      "key": "XF-05/S01/SC-PROFILE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:17:52.183Z"
+    },
+    {
+      "key": "XF-13/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:25:49.840Z"
+    },
+    {
+      "key": "FL-01/S05/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:31:08.129Z"
+    },
+    {
+      "key": "FL-06/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:19:02.122Z"
+    },
+    {
+      "key": "XF-09/S02/SC-DECIDE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:50:14.183Z"
+    },
+    {
+      "key": "FL-02/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:00:30.194Z"
+    },
+    {
+      "key": "XF-11/XF-11-AP2",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:07:07.074Z"
+    },
+    {
+      "key": "XF-01/S05",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:30:18.338Z"
+    },
+    {
+      "key": "XF-04/XF-04-AP2",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:19:11.368Z"
+    },
+    {
+      "key": "XF-08/BR-01",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "السبب موضح في ال rects",
+      "updatedAt": "2026-12-23T08:48:28.660Z"
+    },
+    {
+      "key": "Q-12",
+      "reviewer": "Hayek",
+      "decision": "answered",
+      "notes": "التاكد من شاشات القبول والتحكم والموارد البشرية وةالاشعارات",
+      "updatedAt": "2026-12-23T10:25:46.715Z"
+    },
+    {
+      "key": "FL-01/S06/SC-SUBMIT",
+      "reviewer": "Hayek",
+      "decision": "rejected",
+      "notes": "لا يجب ان تكون كل الحقول اجبارية  بعض التاسكات للا تتطلب نتائج تيست او لينكس بول ريكويست  المسؤول هو من يجب ان يحدد الحقول المطلوبة في كل تاسك",
+      "updatedAt": "2026-12-23T07:39:52.097Z"
+    },
+    {
+      "key": "XF-05/S04/SC-PROFILE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:18:30.273Z"
+    },
+    {
+      "key": "XF-12/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:11:02.265Z"
+    },
+    {
+      "key": "FL-04",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:07:57.545Z"
+    },
+    {
+      "key": "XF-09/S01/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:49:36.767Z"
+    },
+    {
+      "key": "XF-10/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:03:55.708Z"
+    },
+    {
+      "key": "XF-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:07:25.814Z"
+    },
+    {
+      "key": "FL-01/S03/SC-MISSIONS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:20:24.833Z"
+    },
+    {
+      "key": "FL-05/S05/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:13:34.742Z"
+    },
+    {
+      "key": "FL-01/S07",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:40:13.188Z"
+    },
+    {
+      "key": "XF-08/XF-08-AP1",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:47:44.958Z"
+    },
+    {
+      "key": "FL-01/S01/SC-PROJECT",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T07:10:29.824Z"
+    },
+    {
+      "key": "FL-04/S01/SC-PROFILE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:03:21.313Z"
+    },
+    {
+      "key": "FL-05/FL-05-AP3",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:14:13.420Z"
+    },
+    {
+      "key": "FL-10/BR-04",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:14:36.379Z"
+    },
+    {
+      "key": "XF-13/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:25:03.477Z"
+    },
+    {
+      "key": "FL-10/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:13:06.335Z"
+    },
+    {
+      "key": "CF-07",
+      "reviewer": "Hayek",
+      "decision": "answered",
+      "notes": "تُصحّح القاعدة لتوضيح أن قائد الفريق يستطيع عرض جميع المشاريع، بما فيها المشاريع التي لا يتبع لها فريقه. أما صلاحية التعديل على المشاريع خارج نطاق فريقه، فما زالت بانتظار قرار الإدارة بشأن إبقائها أو تقييدها بفريق القائد.",
+      "updatedAt": "2026-12-23T11:14:33.042Z"
+    },
+    {
+      "key": "XF-06/S01/SC-PROFILE",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:21:52.184Z"
+    },
+    {
+      "key": "XF-03/S03/SC-HELPBOARD",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:33:38.146Z"
+    },
+    {
+      "key": "FL-10/S01/SC-SIGNIN",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:12:24.820Z"
+    },
+    {
+      "key": "FL-03/BR-10",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:59:26.415Z"
+    },
+    {
+      "key": "FL-08/BR-09",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:01:22.741Z"
+    },
+    {
+      "key": "FL-02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:16:12.284Z"
+    },
+    {
+      "key": "FL-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:18:52.604Z"
+    },
+    {
+      "key": "XF-02/BR-11",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:16:59.244Z"
+    },
+    {
+      "key": "FL-04/S03",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:04:24.207Z"
+    },
+    {
+      "key": "FL-10/S02",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:12:42.335Z"
+    },
+    {
+      "key": "XF-05/BR-09",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:20:25.449Z"
+    },
+    {
+      "key": "FL-01/BR-09",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "بعض الملفات ترفع وتخزن بلخادم وبعضها محاكاة",
+      "updatedAt": "2026-12-23T07:52:51.830Z"
+    },
+    {
+      "key": "XF-05/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T09:21:19.733Z"
+    },
+    {
+      "key": "XF-10/S01/SC-SOPFORM",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:03:46.988Z"
+    },
+    {
+      "key": "XF-01/S03/SC-APPROVALS",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:30:06.086Z"
+    },
+    {
+      "key": "XF-14/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:27:28.500Z"
+    },
+    {
+      "key": "FL-11/S01",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:16:00.466Z"
+    },
+    {
+      "key": "XF-12/S02/SC-TASK",
+      "reviewer": "Hayek",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:11:04.686Z"
+    }
+  ]
+}
